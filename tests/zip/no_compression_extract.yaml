@@ -1,0 +1,12 @@
+---
+- id: zip.no_compression.extract.0003
+  format: zip
+  fixture: no_compression.zip
+  fixture_sha256: 6430e2336665dca9f0bec47b6c1f1bd0cb2dbc7df8004a7b0870069ffa5b205b
+  operation: extract
+  expect:
+    files:
+    - path: hello.txt
+      path_sha256: 734cad14909bedfafb5b273b6b0eb01fbfa639587d217f78ce9639bba41f4415
+      size: 14
+      sha256: c98c24b677eff44860afea6f493bbaec5bb1c4cbb209c6fc2bbb47f66ff2ad31

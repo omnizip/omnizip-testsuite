@@ -1,0 +1,20 @@
+---
+- id: zip.simple.extract.0004
+  format: zip
+  fixture: simple.zip
+  fixture_sha256: 93efaec0fbd79edefe56de4d50a773cdb0c4b601b403262a024c849b486bc6e1
+  operation: extract
+  expect:
+    files:
+    - path: subdir/test3.txt
+      path_sha256: cada921172a89d83a12bf52bf448337fbfeda307e266bfdfcdb3ae3383ac56dd
+      size: 20
+      sha256: fae2d81b0842988d4fca4c55f7657aae86bb2025ab6000164328aad97f1394a3
+    - path: test1.txt
+      path_sha256: 53387ed7b30d46708e40d0022cd0c0c0c8c812d77236c45e5c29a312e92ad848
+      size: 13
+      sha256: dffd6021bb2bd5b0af676290809ec3a53191dd81c7f70a4b28688a362182986f
+    - path: test2.txt
+      path_sha256: 13e29841e34bc141f8f31eead2f50ce21fd3d09dcf406776d844f6e65b80527c
+      size: 20
+      sha256: f29bc64a9d3732b4b9035125fdb3285f5b6455778edca72414671e0ca3b2e0de

@@ -1,0 +1,20 @@
+---
+- id: zip.simple.list.0004
+  format: zip
+  fixture: simple.zip
+  fixture_sha256: 93efaec0fbd79edefe56de4d50a773cdb0c4b601b403262a024c849b486bc6e1
+  operation: list
+  expect:
+    entries:
+    - path: test1.txt
+      path_sha256: 53387ed7b30d46708e40d0022cd0c0c0c8c812d77236c45e5c29a312e92ad848
+      size: 13
+      crc32: ec4ac3d0
+    - path: test2.txt
+      path_sha256: 13e29841e34bc141f8f31eead2f50ce21fd3d09dcf406776d844f6e65b80527c
+      size: 20
+      crc32: ec6afe47
+    - path: subdir/test3.txt
+      path_sha256: cada921172a89d83a12bf52bf448337fbfeda307e266bfdfcdb3ae3383ac56dd
+      size: 20
+      crc32: '09313a56'

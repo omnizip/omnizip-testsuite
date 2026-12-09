@@ -1,0 +1,12 @@
+---
+- id: zip.large_text.list.0001
+  format: zip
+  fixture: large_text.zip
+  fixture_sha256: 0fa1877f9c709292b953eb1102c4b0660ea13688807a382791ab372d82557e13
+  operation: list
+  expect:
+    entries:
+    - path: large.txt
+      path_sha256: 3cf82bdf701ce71fe21fe8c7ddc3dcf83ef8afa430cb8295194914f72f8de205
+      size: 92500
+      crc32: 24ea928b

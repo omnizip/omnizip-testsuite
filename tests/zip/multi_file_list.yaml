@@ -1,0 +1,16 @@
+---
+- id: zip.multi_file.list.0002
+  format: zip
+  fixture: multi_file.zip
+  fixture_sha256: d561bd1a359f1f563ca839ea3887f1ca4cba7a28ab88a618fd003afa5bc382b1
+  operation: list
+  expect:
+    entries:
+    - path: hello.txt
+      path_sha256: 734cad14909bedfafb5b273b6b0eb01fbfa639587d217f78ce9639bba41f4415
+      size: 700
+      crc32: d61674e6
+    - path: data.txt
+      path_sha256: e52a380d24e82f4e2f7b03bb0e99bd26e874e5b46aad27e52b967e9cf468b7c4
+      size: 900
+      crc32: 0ed86856

@@ -1,0 +1,12 @@
+---
+- id: zip.large_text.extract.0001
+  format: zip
+  fixture: large_text.zip
+  fixture_sha256: 0fa1877f9c709292b953eb1102c4b0660ea13688807a382791ab372d82557e13
+  operation: extract
+  expect:
+    files:
+    - path: large.txt
+      path_sha256: 3cf82bdf701ce71fe21fe8c7ddc3dcf83ef8afa430cb8295194914f72f8de205
+      size: 92500
+      sha256: 1cda4f0cc3eecbff16a65bfb11cca6fe3e594eb597093c3e879ecbce73d222d6

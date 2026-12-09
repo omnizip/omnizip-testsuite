@@ -1,0 +1,12 @@
+---
+- id: zip.simple_deflate.list.0005
+  format: zip
+  fixture: simple_deflate.zip
+  fixture_sha256: 1eaba572d40b87a42e1b4e8581c27100185a33537f4cd9c1c3150c7a9dd27e2a
+  operation: list
+  expect:
+    entries:
+    - path: hello.txt
+      path_sha256: 734cad14909bedfafb5b273b6b0eb01fbfa639587d217f78ce9639bba41f4415
+      size: 700
+      crc32: d61674e6
